@@ -1,0 +1,5 @@
+**_Arctic Zephyr: From Ashes_** and **_Arctic Zephyr: For Another Age_** are skin addons for [Kodi](http://kodi.tv) developed by the **From Ashes Project** and published by **[NortheBridge](https://northebridge.com)** under the AGPL 3 License with a non-commercial use clause limitation. It is based on _Arctic Zephyr_ developed by Jurialmonkey and the successors to _Arctic Zephyr: Exploded_ as well as _Arctic Zephyr: Braz_.
+
+The From Ashes Project encourages everyone to get involved in the development of From Ashes and For Another Age. The open source nature of the From Ashes Project can be a very rewarding experience.
+
+Although we have provided some useful information here, to discover more about the From Ashes Project, visit the **[From Ashes Waypoint on NortheBridge](https://northebridge.com/systems/oss/kodi/fromashes)** where you can report bugs, vote on features, and get further involved in the From Ashes Project!
